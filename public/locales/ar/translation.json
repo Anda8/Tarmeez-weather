@@ -1,0 +1,21 @@
+{
+    "Cairo":"القاهره",
+  "min": "الصغرى",
+  "max": "الكبرى",
+  "light rain": "أمطار خفيفة",
+  "clear sky": "سماء صافية",
+  "few clouds": "غيوم قليلة",
+  "scattered clouds": "غيوم متفرقة",
+  "broken clouds": "غيوم متقطعة",
+  "shower rain": "زخات مطر",
+  "overcast clouds":"سحب غائمة",
+  "rain": "أمطار",
+  "thunderstorm": "عاصفة رعدية",
+  "snow": "ثلوج",
+  "mist": "ضباب",
+  "Wind Speed":"سرعة الرياح",
+  "Direction":"الإتجاه",
+  "m/s":"م/ث",
+  "Loading weather...": "... جاري تحميل الطقس "
+
+}
